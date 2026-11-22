@@ -120,8 +120,10 @@ PATCHES_LINUX_21_0 = [
     ),
 ]
 
-# Resolve 21.1.x (verified on 21.1.1.0010)
+# Resolve 21.1.x (verified on 21.1.1.0010) and 21.2.x (verified on 21.2.0.0006).
 # Same dispatcher structure as 21.0.x; only the je/jne displacement bytes differ.
+# 21.2.0 reuses the 21.1.x displacements unchanged (d1/c9) — code positions move,
+# the matched bytes do not, so both versions share this pattern set.
 PATCHES_LINUX_21_1 = [
     # Patch 0: license-check dispatcher (op-ids 0,3,4,13,5).
     #   be 05 00 00 00   mov esi, 5
