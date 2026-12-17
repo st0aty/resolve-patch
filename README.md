@@ -10,7 +10,9 @@ Verified on:
 
 - **DaVinci Resolve 20.3.2.9**
 - **DaVinci Resolve 21.0.0.28**
-- **DaVinci Resolve 21.2.0.0006** (Linux)
+- **DaVinci Resolve 21.1.1.0010** (verified on Linux)
+- **DaVinci Resolve 21.2.0.0006** (verified on Linux)
+- **DaVinci Resolve 21.2.2.0009** (verified on Linux)
 - **Fusion Studio 20.3.2**
 - **Fusion Studio 21.0.0.25**
 
